@@ -38,7 +38,7 @@ Docker · Git · Vercel · Render · Hugging Face Spaces
 ## Education
 
 **BS Computer Science** — Quaid-e-Azam University, Islamabad
-Final Year | 6 Semesters Completed | 2023–2027 | CGPA: 3.2
+Final Year | 6 Semesters Completed | 2023–2027 
 
 Coursework: Machine Learning · Software Quality Assurance · Computer Vision · Data Structures & Algorithms · Database Systems · Operating Systems · OOP · Analysis & Design of Software
 
